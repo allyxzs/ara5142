@@ -1,0 +1,10 @@
+name: ara5142
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Speedruns Chronicler — speedruns chronicler with timeline, milestones, notes and retrospective (ARA 5142, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5142:
+    main: src/main.cr
